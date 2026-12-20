@@ -6,5 +6,19 @@
   "pdf": "https://prsindia.org/files/bills_acts/bills_states/kerala/2026/Bill37-2026KL.pdf",
   "event": "Gazette publication",
   "summary": "Concerns Public Service Commission functions relating to university services.",
-  "status": "Source and legislative status require independent verification"
+  "status": "Listed for consideration",
+  "statusDate": "2026-12-08",
+  "statusNote": "The Assembly agenda confirms scheduling. Passage and assent remain unverified.",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "event": "Gazette publication",
+      "source": "https://www.niyamasabha.org/codes/bills_pub.htm"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Listed for consideration after subject committee report",
+      "source": "https://www.niyamasabha.org/codes/16kla/session_3/List%20of%20Business/AGENDA%2008.12.2026.pdf#page=3"
+    }
+  ]
 }
