@@ -1,0 +1,43 @@
+{
+  "title": "THE BANKERS' BOOKS EVIDENCE BILL, 2026",
+  "date": "2026-08-03",
+  "house": "Lok Sabha",
+  "number": "147",
+  "jurisdiction": "Central",
+  "ministry": "FINANCE",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-08-03",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-08-05",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-08-10",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-08-13",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-08-13",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro832026124359PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/as%20passed85202622355PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/147821202623844PM.pdf?source=legislation",
+    "errataFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Errata/corrigenda%20for%20BBE%20Bill%202026832026124415PM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "15",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-147"
+}

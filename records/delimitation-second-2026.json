@@ -31,5 +31,17 @@
       "event": "Presidential assent and Gazette publication",
       "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
     }
-  ]
+  ],
+  "house": "Lok Sabha",
+  "number": "159",
+  "ministry": "LAW AND JUSTICE",
+  "source": "https://sansad.in/ls/legislation/bills",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20DELI11302026124247PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1591222026100549AM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/Delimitation12162026113133AM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "23",
+  "actYear": 2026
 }

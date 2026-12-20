@@ -1,0 +1,43 @@
+{
+  "title": "THE JAN VISHWAS (AMENDMENT OF PROVISIONS) BILL, 2026",
+  "date": "2026-03-27",
+  "house": "Lok Sabha",
+  "number": "104",
+  "jurisdiction": "Central",
+  "ministry": "COMMERCE AND INDUSTRY",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-03-27",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-04-01",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-04-02",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-04-07",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-04-07",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20jan%20vishwas327202622259PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/E%20as%20passed422026101130AM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/JAN%20VISHWAS421202651837PM.pdf?source=legislation",
+    "errataFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Errata/H%20CORRI327202622412PM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "8",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-104"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "THE APPROPRIATION BILL, 2026",
+  "date": "2026-03-13",
+  "house": "Lok Sabha",
+  "number": "72",
+  "jurisdiction": "Central",
+  "ministry": "FINANCE",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-03-13",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-03-13",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-03-17",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-03-21",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-03-21",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO313202631719PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/ASSENTED412026125101PM.pdf?source=legislation"
+  },
+  "registerStatus": "Assented",
+  "actNumber": "2",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-72"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "THE ANDHRA PRADESH REORGANISATION (AMENDMENT) BILL, 2026",
+  "date": "2026-04-01",
+  "house": "Lok Sabha",
+  "number": "105",
+  "jurisdiction": "Central",
+  "ministry": "HOME AFFAIRS",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-04-01",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-04-01",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-04-02",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-04-06",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-04-06",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro412026124446PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/E%20as%20passed%20AP%20BILL422026110154AM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/AP421202651814PM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "7",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-105"
+}

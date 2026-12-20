@@ -1,0 +1,43 @@
+{
+  "title": "THE TRIBUNALS REFORMS BILL, 2026",
+  "date": "2026-08-10",
+  "house": "Lok Sabha",
+  "number": "153",
+  "jurisdiction": "Central",
+  "ministry": "LAW AND JUSTICE",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-08-10",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-08-10",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-08-11",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-08-13",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-08-13",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20Tribunal8102026124202PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/passed810202625411PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/153821202623736PM.pdf?source=legislation",
+    "errataFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Errata/Hindi%20Corrigenda8102026124303PM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "17",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-153"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "THE UNION TERRITORIES LAWS (AMENDMENT) BILL, 2026",
+  "date": "2026-04-16",
+  "house": "Lok Sabha",
+  "number": "109",
+  "jurisdiction": "Central",
+  "ministry": "HOME AFFAIRS",
+  "status": "Withdrawn",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-04-16",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Withdrawn (observed)",
+      "date": "2026-12-20",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-12-20",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro%20union416202612834PM.pdf?source=legislation"
+  },
+  "registerStatus": "Withdrawn",
+  "actNumber": "",
+  "actYear": null,
+  "observed": "2026-12-20",
+  "slug": "lok-sabha-2026-109"
+}

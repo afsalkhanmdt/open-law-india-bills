@@ -31,5 +31,17 @@
       "event": "Presidential assent and Gazette publication",
       "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
     }
-  ]
+  ],
+  "house": "Lok Sabha",
+  "number": "158",
+  "ministry": "LAW AND JUSTICE",
+  "source": "https://sansad.in/ls/legislation/bills",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro11302026123910PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1581222026100519AM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/CAB12162026113116AM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "",
+  "actYear": null
 }

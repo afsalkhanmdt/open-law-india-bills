@@ -31,5 +31,17 @@
       "event": "Presidential assent and Gazette publication",
       "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
     }
-  ]
+  ],
+  "house": "Lok Sabha",
+  "number": "160",
+  "ministry": "HOME AFFAIRS",
+  "source": "https://sansad.in/ls/legislation/bills",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20UNION11302026124532PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1601222026100613AM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/UTs12162026113145AM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "22",
+  "actYear": 2026
 }

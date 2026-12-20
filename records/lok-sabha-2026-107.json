@@ -1,0 +1,31 @@
+{
+  "title": "THE CONSTITUTION (ONE HUNDRED AND THIRTY-FIRST AMENDMENT) BILL, 2026",
+  "date": "2026-04-16",
+  "house": "Lok Sabha",
+  "number": "107",
+  "jurisdiction": "Central",
+  "ministry": "LAW AND JUSTICE",
+  "status": "Negatived",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-04-16",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Negatived (observed)",
+      "date": "2026-12-20",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-12-20",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO416202612944PM.pdf?source=legislation"
+  },
+  "registerStatus": "Negatived",
+  "actNumber": "",
+  "actYear": null,
+  "observed": "2026-12-20",
+  "slug": "lok-sabha-2026-107"
+}
