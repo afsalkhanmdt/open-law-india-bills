@@ -6,5 +6,19 @@
   "pdf": "https://prsindia.org/files/bills_acts/bills_states/kerala/2026/Bill41-2026KL.pdf",
   "event": "Gazette publication",
   "summary": "Concerns sportsperson welfare, sports development and governance.",
-  "status": "Source and legislative status require independent verification"
+  "status": "Assembly passage reported",
+  "statusDate": "2026-12-10",
+  "statusNote": "Assent remains unverified.",
+  "history": [
+    {
+      "date": "2026-12-02",
+      "event": "Gazette publication",
+      "source": "https://www.niyamasabha.org/codes/bills_pub.htm"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Legislative Assembly passage reported",
+      "source": "https://www.onmanorama.com/news/kerala/2026/12/11/new-bill-to-reshape-keralam-s-sports-landscape.html"
+    }
+  ]
 }
