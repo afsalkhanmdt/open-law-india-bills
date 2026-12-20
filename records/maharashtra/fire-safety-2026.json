@@ -6,5 +6,19 @@
   "pdf": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/Bill99of2026MH.pdf",
   "event": "Introduced",
   "summary": "Proposes changes to building height permissions, fire safety requirements, occupancy classifications and the Fire Protection Fund.",
-  "status": "Source and legislative status require independent verification"
+  "status": "Assembly passage reported",
+  "statusDate": "2026-12-14",
+  "statusNote": "Legislative Council passage and assent remain unverified.",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "event": "Introduced",
+      "source": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/Bill99of2026MH.pdf"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Legislative Assembly passage reported",
+      "source": "https://timesofindia.indiatimes.com/city/nagpur/maha-to-replace-nbc-fire-norms-ease-height-rules-for-edu-buildings/articleshow/136739692.cms"
+    }
+  ]
 }
