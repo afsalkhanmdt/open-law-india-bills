@@ -1,0 +1,28 @@
+name: Inspect public register schema
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/register.yml]
+permissions: {contents: read}
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: npm install playwright@1.56.1
+      - run: |
+          node <<'JS'
+          (async()=>{
+          const b=await require('playwright').chromium.launch({channel:'chrome'});
+          await Promise.all(['ls','rs'].map(async h=>{
+          let p=await b.newPage();
+          p.on('response',async r=>{
+          if(/bill/i.test(r.url())&&['xhr','fetch'].includes(r.request().resourceType()))console.log(h,r.url(),r.status(),r.request().postData(),(await r.text().catch(()=>'' )).slice(0,2200))
+          })
+          await p.goto('https://sansad.in/'+h+'/legislation/bills',{waitUntil:'domcontentloaded'});
+          await p.waitForTimeout(12000);
+          console.log(h,(await p.locator('body').innerText()).slice(0,700))
+          }))
+          await b.close()
+          })()
+          JS
