@@ -29,6 +29,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          date -u +%Y-%m > records/.last-sync-month
           git add records/
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Refresh bills from public sources'
