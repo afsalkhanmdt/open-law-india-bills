@@ -1,0 +1,42 @@
+{
+  "title": "The Prevention of Insults to National Honour (Amendment) Bill, 2026",
+  "date": "2026-07-24",
+  "house": "Rajya Sabha",
+  "number": "LIX",
+  "jurisdiction": "Central",
+  "ministry": "HOME AFFAIRS",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Rajya Sabha",
+      "date": "2026-07-24",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-07-29",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-07-30",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-08-06",
+      "source": "https://sansad.in/rs/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/rs/legislation/bills",
+  "statusDate": "2026-08-06",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/e724202624345PM.pdf?source=legislation",
+    "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/e729202683518PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedBothHouses/Both%20Houses%20(Assented%20Copy)810202624600PM.pdf?source=legislation"
+  },
+  "registerStatus": "Assented",
+  "actNumber": "11",
+  "actYear": 2026,
+  "slug": "rajya-sabha-2026-lix"
+}

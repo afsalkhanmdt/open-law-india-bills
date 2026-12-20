@@ -1,0 +1,42 @@
+{
+  "title": "THE SUPREME COURT (NUMBER OF JUDGES) AMENDMENT BILL, 2026",
+  "date": "2026-07-20",
+  "house": "Lok Sabha",
+  "number": "128",
+  "jurisdiction": "Central",
+  "ministry": "LAW AND JUSTICE",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-07-20",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-08-03",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-08-05",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-08-11",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-08-11",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/english7202026122228PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/as%20passed84202694203AM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/sc824202655546PM.pdf?source=legislation"
+  },
+  "registerStatus": "Assented",
+  "actNumber": "14",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-128"
+}

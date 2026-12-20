@@ -1,0 +1,43 @@
+{
+  "title": "The Micro, Small and Medium Enterprises Development (Amendment) Bill, 2026",
+  "date": "2026-07-28",
+  "house": "Rajya Sabha",
+  "number": "LXXII",
+  "jurisdiction": "Central",
+  "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Rajya Sabha",
+      "date": "2026-07-28",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-08-03",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-08-07",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-08-13",
+      "source": "https://sansad.in/rs/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/rs/legislation/bills",
+  "statusDate": "2026-08-13",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/e728202624419PM.pdf?source=legislation",
+    "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/e85202641732PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedBothHouses/Micro824202660038PM.pdf?source=legislation",
+    "errataFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Errata/ee728202624347PM.pdf?source=legislation"
+  },
+  "registerStatus": "Assented",
+  "actNumber": "16",
+  "actYear": 2026,
+  "slug": "rajya-sabha-2026-lxxii"
+}

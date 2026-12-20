@@ -1,0 +1,41 @@
+{
+  "title": "THE APPROPRIATION (NO. 3) BILL, 2026",
+  "date": "2026-08-04",
+  "house": "Lok Sabha",
+  "number": "149",
+  "jurisdiction": "Central",
+  "ministry": "FINANCE",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-08-04",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-08-04",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-08-06",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-08-11",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-08-11",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro84202621958PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/apprp824202660255PM.pdf?source=legislation"
+  },
+  "registerStatus": "Assented",
+  "actNumber": "13",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-149"
+}

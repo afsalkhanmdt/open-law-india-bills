@@ -1,0 +1,43 @@
+{
+  "title": "The Central Armed Police Forces (General Administration) Bill, 2026",
+  "date": "2026-03-25",
+  "house": "Rajya Sabha",
+  "number": "XLI",
+  "jurisdiction": "Central",
+  "ministry": "HOME AFFAIRS",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Rajya Sabha",
+      "date": "2026-03-25",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-04-01",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-04-02",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-04-09",
+      "source": "https://sansad.in/rs/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/rs/legislation/bills",
+  "statusDate": "2026-04-09",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/be325202625631PM.pdf?source=legislation",
+    "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/CAPF%20ENG41202661554PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedBothHouses/both4152026112839AM.pdf?source=legislation",
+    "errataFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Errata/ee325202625647PM.pdf?source=legislation"
+  },
+  "registerStatus": "Assented",
+  "actNumber": "9",
+  "actYear": 2026,
+  "slug": "rajya-sabha-2026-xli"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "THE MINES AND MINERALS (DEVELOPMENT AND REGULATION) AMENDMENT BILL, 2026",
+  "date": "2026-08-10",
+  "house": "Lok Sabha",
+  "number": "154",
+  "jurisdiction": "Central",
+  "ministry": "MINES",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-08-10",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-08-12",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-08-13",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-08-17",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-08-17",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro%20THE%20MINES%20Eng813202633846PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/passed813202633711PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/154821202623801PM.pdf?source=legislation",
+    "errataFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Errata/CORRIGENDUM8102026125036PM.pdf?source=legislation"
+  },
+  "registerStatus": "Assented",
+  "actNumber": "20",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-154"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "THE INDUSTRIAL RELATIONS CODE (AMENDMENT) BILL, 2026",
+  "date": "2026-02-11",
+  "house": "Lok Sabha",
+  "number": "33",
+  "jurisdiction": "Central",
+  "ministry": "LABOUR  AND  EMPLOYMENT",
+  "status": "Enacted",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-02-11",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-02-12",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-02-12",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent",
+      "date": "2026-02-16",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-02-16",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO2112026123608PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/PASSED212202645642PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/President%20Assent%20BOTH%20HOUSES219202623822PM.pdf?source=legislation"
+  },
+  "registerStatus": "Assented",
+  "actNumber": "1",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-33"
+}
