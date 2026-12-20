@@ -65,7 +65,7 @@ def norm(title):
 
 def collect(code, house):
     # Keep following earlier introductions as long as they are unresolved.
-    floor = min([today.year] + [int(r["date"][:4]) for r in existing.values()
+    floor = min([max(2026, today.year - 1)] + [int(r["date"][:4]) for r in existing.values()
                                 if r.get("house") == house and r["status"] not in terminal])
     source = f"https://sansad.in/{code}/legislation/bills"
     for page in range(1, 101):
@@ -151,8 +151,8 @@ for code, house in [("ls","Lok Sabha"), ("rs","Rajya Sabha")]:
             blocked.add(key)
             errors.add("Unclear " + re.sub("[^a-zA-Z0-9 .-]", "", " ".join(key))[:65])
             print("Held", key, exc, row.get("billName"))
-if not groups:
-    raise RuntimeError("No usable bills")
+if not groups and any(v["status"] not in terminal and "house" in v for v in existing.values()):
+    raise RuntimeError("No usable bills for unresolved records")
 
 legacy = {"constitution-amendment-132-2026":"158","delimitation-second-2026":"159",
           "union-territories-laws-second-2026":"160"}
@@ -242,6 +242,9 @@ def kerala():
             history=[dict(event="Published by Kerala Legislature",date=date.isoformat(),source=source)]))
     if not rows:
         raise ValueError("Empty Kerala register")
+    for slug,record in existing.items():
+        if record.get("assembly")==16 and slug not in rows:
+            errors.add("Missing "+slug)
     for slug,items in rows.items():
         if any(i!=items[0] for i in items) or existing.get(slug,items[0])!=items[0]:
             errors.add("Conflict "+slug)
