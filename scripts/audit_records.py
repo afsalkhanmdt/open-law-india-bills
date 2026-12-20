@@ -55,6 +55,19 @@ def main() -> int:
         except Exception as exc:
             issues.append((path.name, "Invalid JSON: " + str(exc)))
             continue
+        for field in ("date", "statusDate"):
+            value = record.get(field)
+            if value:
+                try:
+                    dt.date.fromisoformat(value)
+                except (TypeError, ValueError):
+                    issues.append((path.name, "Invalid " + field + " date"))
+        for index, item in enumerate(record.get("history", [])):
+            if isinstance(item, dict) and item.get("date"):
+                try:
+                    dt.date.fromisoformat(item["date"])
+                except (TypeError, ValueError):
+                    issues.append((path.name, f"Invalid history date at entry {index + 1}"))
         missing = [key for key in REQUIRED if not record.get(key)]
         for key in missing:
             issues.append((path.name, "Missing required field " + key))
