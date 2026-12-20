@@ -131,7 +131,7 @@ def parse(row, source, house):
             and isinstance(v,str) and v.startswith("https://sansad.in/getFile/")}
     return dict(title=title, date=intro, house=house, number=number, jurisdiction="Central",
                 ministry=row.get("ministryName"), status=status, history=history, source=source,
-                statusDate=max(dates.values()), documents=docs, registerStatus=label,
+                statusDate=max(dates.values()), documents=docs, registerStatus="Assented" if assent and label in ("Passed","Assented") else label,
                 actNumber=str(row.get("actNo") or "").strip(), actYear=row.get("actYear"))
 
 
@@ -169,7 +169,7 @@ for key, candidates in groups.items():
             elif r["documents"][field] != value:
                 print("Document variants",key,field)
     title = norm(r["title"])
-    matches = [s for s,v in existing.items() if norm(v["title"]) == title or
+    matches = [s for s,v in existing.items() if v["jurisdiction"]=="Central" and norm(v["title"]) == title or
                ("house" in v and identity(v)==key) or
                (s in legacy and key==("Lok Sabha","2026",legacy[s]))]
     slug = matches[0] if matches else "-".join(key).lower().replace(" ","-")
@@ -201,4 +201,57 @@ for key, candidates in groups.items():
 for s,v in existing.items():
     if v["status"] not in terminal and "house" in v and identity(v) not in groups:
         errors.add("Missing "+s)
+
+def kerala():
+    import html
+    from urllib.parse import urljoin, urlparse
+    source = "https://www.niyamasabha.org/codes/bills_pub.htm"
+    def fetch():
+        with urlopen(Request(source,headers={"User-Agent":"Mozilla/5.0"}),timeout=25) as f:
+            return f.read().decode("utf8","replace")
+    page = retry(fetch)
+    def clean(s):
+        return " ".join(html.unescape(re.sub("<[^>]*>", "", s)).split())
+    if not re.search(r"16\s*th\s*KLA",clean(page),re.I):
+        raise ValueError("Kerala Assembly changed")
+    rows = defaultdict(list)
+    for section in re.split(r"<tr\b[^>]*>",page,flags=re.I):
+        cells = [clean(x) for x in re.findall(r"<td\b[^>]*>(.*?)</td>",section,re.I|re.S)]
+        if not cells or not cells[0].isdigit():
+            continue
+        n = cells[0]
+        links = [(clean(t),urljoin(source,u.strip()).replace(" ","%20")) for u,t in
+                 re.findall(r"""<a\b[^>]*?href\s*=\s*["']([^"']+)["'][^>]*>(.*?)</a>""",section,re.I|re.S)
+                 if "bill" in clean(t).lower()]
+        dates = re.findall(r"\b\d{2}-\d{2}-\d{4}\b",clean(section))
+        if not links or not dates:
+            errors.add("Cannot match Kerala 16 bill "+n)
+            print(n,cells[:1],clean(section)[:100])
+            continue
+        name,pdf = links[0]
+        date = dt.datetime.strptime(dates[0],"%d-%m-%Y").date()
+        if (str(date.year) not in name or date > today or len(links)!=1 or
+            urlparse(pdf).hostname not in ("www.niyamasabha.org","niyamasabha.org") or
+            urlparse(pdf).scheme!="https"):
+            errors.add("Unclear Kerala 16 bill "+n)
+            print(n,name,pdf)
+            continue
+        slug = "kerala-16-"+n
+        rows[slug].append(dict(slug=slug,number=n,title=name,date=date.isoformat(),
+            jurisdiction="Kerala",assembly=16,status="Published",pdf=pdf,source=source,
+            history=[dict(event="Published by Kerala Legislature",date=date.isoformat(),source=source)]))
+    if not rows:
+        raise ValueError("Empty Kerala register")
+    for slug,items in rows.items():
+        if any(i!=items[0] for i in items) or existing.get(slug,items[0])!=items[0]:
+            errors.add("Conflict "+slug)
+        elif slug not in existing:
+            save(root/(slug+".json"),items[0])
+
+try:
+    kerala()
+except Exception as exc:
+    print("Kerala register unavailable",repr(exc))
+    errors.add("Kerala register failure")
+
 finish()
