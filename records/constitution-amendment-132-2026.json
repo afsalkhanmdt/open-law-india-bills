@@ -4,7 +4,32 @@
   "title": "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026",
   "date": "2026-11-30",
   "pdf": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1581222026100519AM.pdf?source=legislation",
-  "event": "Reported introduction",
+  "event": "Introduced in Lok Sabha",
   "summary": "Part of a legislative package concerning parliamentary and assembly representation and women's reservation.",
-  "status": "Source and legislative status require independent verification"
+  "status": "Enacted",
+  "statusDate": "2026-12-12",
+  "act": "Constitution (One Hundred and Seventh Amendment) Act, 2026",
+  "statusNote": "State ratification was completed. Enacted as the Constitution (One Hundred and Seventh Amendment) Act, 2026.",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "event": "Introduced in Lok Sabha",
+      "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "Passed by Lok Sabha",
+      "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Passed by Rajya Sabha",
+      "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Presidential assent and Gazette publication",
+      "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
+    }
+  ]
 }
