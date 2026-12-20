@@ -158,6 +158,16 @@ legacy = {"constitution-amendment-132-2026":"158","delimitation-second-2026":"15
           "union-territories-laws-second-2026":"160"}
 for key, candidates in groups.items():
     r = candidates[0]
+    # Multiple register rows may attach different documents to identical events.
+    for other in candidates[1:]:
+        for field in set(r) - {"documents"}:
+            if other[field] != r[field]:
+                print("Difference",key,field,r[field],other[field])
+        for field, value in other["documents"].items():
+            if field not in r["documents"]:
+                r["documents"][field] = value
+            elif r["documents"][field] != value:
+                print("Document variants",key,field)
     title = norm(r["title"])
     matches = [s for s,v in existing.items() if norm(v["title"]) == title or
                ("house" in v and identity(v)==key) or
@@ -166,7 +176,7 @@ for key, candidates in groups.items():
     old = existing.get(slug,{})
     previous = {e["event"].split(" and Gazette")[0]:e["date"] for e in old.get("history",[]) if not e["event"].endswith("(observed)")}
     current = {e["event"]:e["date"] for e in r["history"]}
-    if (key in blocked or len(matches)>1 or any(v!=r for v in candidates)
+    if (key in blocked or len(matches)>1 or any(any(v[f]!=r[f] for f in r if f!="documents") for v in candidates)
         or any(k!=key and norm(v[0]["title"])==title for k,v in groups.items())
         or old and (norm(old["title"])!=title or old["date"]!=r["date"]
                     or "house" in old and identity(old)!=key
