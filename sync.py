@@ -175,10 +175,13 @@ for key, candidates in groups.items():
     slug = matches[0] if matches else "-".join(key).lower().replace(" ","-")
     old = existing.get(slug,{})
     previous = {e["event"].split(" and Gazette")[0]:e["date"] for e in old.get("history",[]) if not e["event"].endswith("(observed)")}
+    # Agenda dates precede introduction and do not identify the bill number.
+    agenda = old.get("agenda") is True and old.get("status") == "Listed for introduction"
+    previous.pop("Listed in the winter session agenda", None)
     current = {e["event"]:e["date"] for e in r["history"]}
     if (key in blocked or len(matches)>1 or any(any(v[f]!=r[f] for f in r if f!="documents") for v in candidates)
         or any(k!=key and norm(v[0]["title"])==title for k,v in groups.items())
-        or old and (norm(old["title"])!=title or old["date"]!=r["date"]
+        or old and (norm(old["title"])!=title or (old["date"]>r["date"] if agenda else old["date"]!=r["date"])
                     or "house" in old and identity(old)!=key
                     or slug in legacy and key!=("Lok Sabha","2026",legacy[slug])
                     or old["status"] in terminal and old["status"]!=r["status"]
@@ -196,6 +199,7 @@ for key, candidates in groups.items():
             history.append(dict(event=r["status"]+" (observed)",date=observed,source=r["source"]))
     obj = {**old, **r, "slug":slug, "title":old.get("title",r["title"]),
            "history":sorted(history,key=lambda e:e["date"])}
+    obj.pop("agenda",None)
     if obj != old:
         save(root / (slug+".json"),obj)
 for s,v in existing.items():
@@ -256,5 +260,70 @@ try:
 except Exception as exc:
     print("Kerala register unavailable",repr(exc))
     errors.add("Kerala register failure")
+
+def delhi():
+    import html
+    url = "https://delhiassembly.delhi.gov.in/dlas-govt-bills"
+    def fetch():
+        with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0"}),timeout=25) as f:
+            return f.read().decode("utf8")
+    page = retry(fetch)
+    tracked = {(v["number"],v["date"][:4]):v for v in existing.values()
+               if v["jurisdiction"]=="Delhi" and v.get("number")}
+    seen = set()
+    staged = {}
+    for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>",page,re.I|re.S):
+        cells = [" ".join(html.unescape(re.sub("<[^>]*>","",x)).split())
+                 for x in re.findall(r"<td\b[^>]*>(.*?)</td>",row,re.I|re.S)]
+        if len(cells)<7 or not re.fullmatch(r"\d+/\d{4}",cells[1]):
+            continue
+        number,year = cells[1].split("/")
+        key = number,year
+        old = tracked.get(key,{})
+        slug = old.get("slug",f"delhi-assembly-{year}-{number}")
+        title = cells[2]
+        try:
+            dates = [dt.datetime.strptime(x[:10],"%d-%m-%Y").date().isoformat() if x.strip("- ") else None
+                     for x in cells[4:7]]
+            intro,passed,assent = dates
+            if not intro or intro<"2026-12-18" and not old:
+                continue
+            seen.add(key)
+            dated = [d for d in dates if d]
+            if (dated!=sorted(dated) or dated[-1]>today.isoformat() or intro[:4]!=year
+                or assent and not passed or "bill" not in title.lower() or year not in title
+                or norm(old.get("title",title))!=norm(title)
+                or any(k!=key and norm(v["title"])==norm(title) for k,v in tracked.items())
+                or not old and slug in existing):
+                raise ValueError("inconsistent identity or dates")
+            history = [dict(event=e,date=d,source=url) for e,d in zip(
+                ["Introduced in Delhi Legislative Assembly","Passed by Delhi Legislative Assembly","Assent recorded"],dates) if d]
+            if any(e not in history for e in old.get("history",[])):
+                raise ValueError("prior evidence changed")
+            obj = dict(old,slug=slug,jurisdiction="Delhi",number=number,date=intro,
+                       title=old.get("title",title),statusDate=dated[-1],source=url,history=history,
+                       summary=old.get("summary","Delhi government bill from the "+cells[3]+" department."),
+                       status="Enacted" if assent else "Passed by Assembly" if passed else "Introduced")
+            if slug in staged and staged[slug]!=obj:
+                raise ValueError("duplicate rows")
+            staged[slug]=obj
+        except ValueError as exc:
+            print(slug,exc,cells[:7])
+            errors.add("Conflict "+slug)
+    if not seen:
+        raise ValueError("No recent Delhi entries")
+    for key,record in tracked.items():
+        if key not in seen and record["status"]!="Enacted":
+            errors.add("Missing "+record["slug"])
+    for slug,obj in staged.items():
+        if "Conflict "+slug not in errors and existing.get(slug)!=obj:
+            save(root/(slug+".json"),obj)
+    print("Delhi register matched",len(seen))
+
+try:
+    delhi()
+except Exception as exc:
+    print("Delhi register unavailable",repr(exc))
+    errors.add("Delhi register failure")
 
 finish()
