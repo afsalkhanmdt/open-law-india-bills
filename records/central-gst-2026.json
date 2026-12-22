@@ -2,17 +2,30 @@
   "slug": "central-gst-2026",
   "jurisdiction": "Central",
   "title": "The Central Goods and Services Tax (Amendment) Bill, 2026",
-  "date": "2026-12-17",
-  "statusDate": "2026-12-17",
-  "status": "Listed for introduction",
+  "date": "2026-12-21",
+  "statusDate": "2026-12-21",
+  "status": "Introduced",
   "summary": "Would amend the Central GST law to implement recommendations from the GST Council’s October 2026 meeting.",
-  "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs",
+  "source": "https://sansad.in/ls/legislation/bills",
   "history": [
     {
       "date": "2026-12-17",
       "event": "Listed in the winter session agenda",
       "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
+    },
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-12-21",
+      "source": "https://sansad.in/ls/legislation/bills"
     }
   ],
-  "agenda": true
+  "house": "Lok Sabha",
+  "number": "163",
+  "ministry": "FINANCE",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202622613PM.pdf?source=legislation"
+  },
+  "registerStatus": "Pending",
+  "actNumber": "",
+  "actYear": null
 }
