@@ -1,0 +1,30 @@
+{
+  "title": "THE APPROPRIATION (NO. 4) BILL, 2026",
+  "date": "2026-12-22",
+  "house": "Lok Sabha",
+  "number": "170",
+  "jurisdiction": "Central",
+  "ministry": "FINANCE",
+  "status": "Passed by Lok Sabha",
+  "history": [
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-12-22",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-12-22",
+      "source": "https://sansad.in/ls/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/ls/legislation/bills",
+  "statusDate": "2026-12-22",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO1222202692418PM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "",
+  "actYear": null,
+  "slug": "lok-sabha-2026-170"
+}
