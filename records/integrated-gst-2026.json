@@ -3,8 +3,8 @@
   "jurisdiction": "Central",
   "title": "The Integrated Goods and Services Tax (Amendment) Bill, 2026",
   "date": "2026-12-21",
-  "statusDate": "2026-12-21",
-  "status": "Introduced",
+  "statusDate": "2026-12-24",
+  "status": "Passed by Lok Sabha",
   "summary": "Would amend the Integrated GST law to implement recommendations from the GST Council’s October 2026 meeting.",
   "source": "https://sansad.in/ls/legislation/bills",
   "history": [
@@ -17,15 +17,21 @@
       "event": "Introduced in Lok Sabha",
       "date": "2026-12-21",
       "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-12-24",
+      "source": "https://sansad.in/ls/legislation/bills"
     }
   ],
   "house": "Lok Sabha",
   "number": "164",
   "ministry": "FINANCE",
   "documents": {
-    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202622845PM.pdf?source=legislation"
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202622845PM.pdf?source=legislation",
+    "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/aspassed1224202645748PM.pdf?source=legislation"
   },
-  "registerStatus": "Pending",
+  "registerStatus": "Passed",
   "actNumber": "",
   "actYear": null
 }

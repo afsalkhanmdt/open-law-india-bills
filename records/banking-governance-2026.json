@@ -2,17 +2,31 @@
   "slug": "banking-governance-2026",
   "jurisdiction": "Central",
   "title": "The Banking Corporate Governance Reforms Bill, 2026",
-  "date": "2026-12-17",
-  "statusDate": "2026-12-17",
-  "status": "Listed for introduction",
+  "date": "2026-12-24",
+  "statusDate": "2026-12-24",
+  "status": "Introduced",
   "summary": "Proposes changes to the governance of public sector banks, including the State Bank of India.",
-  "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs",
+  "source": "https://sansad.in/ls/legislation/bills",
   "history": [
     {
       "date": "2026-12-17",
       "event": "Listed in the winter session agenda",
       "source": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs"
+    },
+    {
+      "event": "Introduced in Lok Sabha",
+      "date": "2026-12-24",
+      "source": "https://sansad.in/ls/legislation/bills"
     }
   ],
-  "agenda": true
+  "house": "Lok Sabha",
+  "number": "167",
+  "ministry": "FINANCE",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO12242026122128PM.pdf?source=legislation",
+    "errataFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Errata/h%20errata12242026122144PM.pdf?source=legislation"
+  },
+  "registerStatus": "Pending",
+  "actNumber": "",
+  "actYear": null
 }
