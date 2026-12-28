@@ -3,15 +3,20 @@
   "jurisdiction": "Assam",
   "title": "The Assam Flood Plain Zoning Bill, 2026",
   "date": "2026-12-14",
-  "statusDate": "2026-12-14",
-  "status": "Introduced",
-  "summary": "Proposes zoning for flood plains in Assam. The Assembly proceedings record its introduction.",
-  "source": "https://www.assambidhansabha.org/legislation/bills/introduced/272",
+  "statusDate": "2026-12-17",
+  "status": "Passed by Assembly",
+  "summary": "Proposes zoning for flood plains in Assam. The Assembly's published proceedings record passage on 17 December 2026; assent has not been verified.",
+  "source": "https://assambidhansabha.org/assets/uploads/uncorrected-proceeding/en/uncorrected_proceeding_2026-12-17_en_HMGWC.pdf#page=114",
   "history": [
     {
       "date": "2026-12-14",
       "event": "Introduced",
       "source": "https://cms.neva.gov.in/NeVA/AS/FileStructures/Notices/b5b6a461-cb68-4a3a-864b-dfd15f928ed0.pdf#page=78"
+    },
+    {
+      "event": "Passed by Legislative Assembly",
+      "date": "2026-12-17",
+      "source": "https://assambidhansabha.org/assets/uploads/uncorrected-proceeding/en/uncorrected_proceeding_2026-12-17_en_HMGWC.pdf#page=114"
     }
   ]
 }

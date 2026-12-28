@@ -5,7 +5,7 @@
   "number": "170",
   "jurisdiction": "Central",
   "ministry": "FINANCE",
-  "status": "Passed by Lok Sabha",
+  "status": "Enacted",
   "history": [
     {
       "event": "Introduced in Lok Sabha",
@@ -16,15 +16,22 @@
       "event": "Passed by Lok Sabha",
       "date": "2026-12-22",
       "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
+      "event": "Presidential assent and Gazette publication",
+      "date": "2026-12-26",
+      "source": "https://egazette.gov.in/WriteReadData/2026/279102.pdf"
     }
   ],
-  "source": "https://sansad.in/ls/legislation/bills",
-  "statusDate": "2026-12-22",
+  "source": "https://egazette.gov.in/WriteReadData/2026/279102.pdf",
+  "statusDate": "2026-12-26",
   "documents": {
-    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO1222202692418PM.pdf?source=legislation"
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO1222202692418PM.pdf?source=legislation",
+    "gazetteFile": "https://egazette.gov.in/WriteReadData/2026/279102.pdf"
   },
   "registerStatus": "Passed",
-  "actNumber": "",
-  "actYear": null,
-  "slug": "lok-sabha-2026-170"
+  "actNumber": "24",
+  "actYear": 2026,
+  "slug": "lok-sabha-2026-170",
+  "assentSource": "https://rashtrapatibhavan.gov.in/central-bills"
 }
