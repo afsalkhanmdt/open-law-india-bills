@@ -1,0 +1,32 @@
+{
+  "title": "The Railways (Amendment) Bill, 2026",
+  "date": "2026-12-28",
+  "house": "Rajya Sabha",
+  "number": "CVI",
+  "jurisdiction": "Central",
+  "ministry": "RAILWAYS",
+  "status": "Passed by Rajya Sabha",
+  "history": [
+    {
+      "event": "Introduced in Rajya Sabha",
+      "date": "2026-12-28",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-12-28",
+      "source": "https://sansad.in/rs/legislation/bills"
+    }
+  ],
+  "source": "https://sansad.in/rs/legislation/bills",
+  "statusDate": "2026-12-28",
+  "documents": {
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/ee1228202631852PM.pdf?source=legislation",
+    "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/EEE1228202691726PM.pdf?source=legislation",
+    "errataFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Errata/ee1228202631945PM.pdf?source=legislation"
+  },
+  "registerStatus": "Passed",
+  "actNumber": "",
+  "actYear": null,
+  "slug": "rajya-sabha-2026-cvi"
+}
