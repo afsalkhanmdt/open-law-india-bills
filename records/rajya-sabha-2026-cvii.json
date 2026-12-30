@@ -5,20 +5,26 @@
   "number": "CVII",
   "jurisdiction": "Central",
   "ministry": "COMMERCE AND INDUSTRY",
-  "status": "Introduced",
+  "status": "Passed by Rajya Sabha",
   "history": [
     {
       "event": "Introduced in Rajya Sabha",
       "date": "2026-12-28",
       "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-12-29",
+      "source": "https://sansad.in/rs/legislation/bills"
     }
   ],
   "source": "https://sansad.in/rs/legislation/bills",
-  "statusDate": "2026-12-28",
+  "statusDate": "2026-12-29",
   "documents": {
-    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/GI-e1228202653741PM.pdf?source=legislation"
+    "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/GI-e1228202653741PM.pdf?source=legislation",
+    "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/ee1229202692717PM.pdf?source=legislation"
   },
-  "registerStatus": "Pending",
+  "registerStatus": "Passed",
   "actNumber": "",
   "actYear": null,
   "slug": "rajya-sabha-2026-cvii"
