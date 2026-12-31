@@ -4,14 +4,19 @@
   "title": "The Delhi Goods and Services Tax (Amendment) Bill, 2026",
   "number": "13",
   "date": "2026-12-18",
-  "statusDate": "2026-12-18",
-  "status": "Introduced",
+  "statusDate": "2026-12-21",
+  "status": "Passed by Assembly",
   "summary": "Proposes amendments to Delhi’s goods and services tax law.",
   "source": "https://delhiassembly.delhi.gov.in/dlas-govt-bills",
   "history": [
     {
-      "date": "2026-12-18",
       "event": "Introduced in Delhi Legislative Assembly",
+      "date": "2026-12-18",
+      "source": "https://delhiassembly.delhi.gov.in/dlas-govt-bills"
+    },
+    {
+      "event": "Passed by Delhi Legislative Assembly",
+      "date": "2026-12-21",
       "source": "https://delhiassembly.delhi.gov.in/dlas-govt-bills"
     }
   ]
