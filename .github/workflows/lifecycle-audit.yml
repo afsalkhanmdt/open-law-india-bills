@@ -1,0 +1,29 @@
+name: Audit bill records and sources
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check records and cited sources
+        run: python3 scripts/audit_records.py
+      - name: Add report to run summary
+        if: always()
+        run: |
+          if [ -f monitoring/report.md ]; then cat monitoring/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bill-source-audit
+          path: monitoring/report.md
+          if-no-files-found: warn
+          retention-days: 30
