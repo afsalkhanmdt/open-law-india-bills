@@ -18,18 +18,23 @@
       "source": "https://sansad.in/ls/legislation/bills"
     },
     {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-12-23",
+      "source": "https://sansad.in/ls/legislation/bills"
+    },
+    {
       "event": "Presidential assent and Gazette publication",
       "date": "2026-12-26",
       "source": "https://egazette.gov.in/WriteReadData/2026/279102.pdf"
     }
   ],
-  "source": "https://egazette.gov.in/WriteReadData/2026/279102.pdf",
+  "source": "https://sansad.in/ls/legislation/bills",
   "statusDate": "2026-12-26",
   "documents": {
     "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO1222202692418PM.pdf?source=legislation",
-    "gazetteFile": "https://egazette.gov.in/WriteReadData/2026/279102.pdf"
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/appro11202731625PM.pdf?source=legislation"
   },
-  "registerStatus": "Passed",
+  "registerStatus": "Assented",
   "actNumber": "24",
   "actYear": 2026,
   "slug": "lok-sabha-2026-170",

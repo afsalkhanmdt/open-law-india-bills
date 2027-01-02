@@ -6,7 +6,7 @@
   "statusDate": "2026-12-26",
   "status": "Enacted",
   "summary": "Proposes extending the special provisions for Delhi through 31 December 2030.",
-  "source": "https://egazette.gov.in/WriteReadData/2026/279103.pdf",
+  "source": "https://sansad.in/rs/legislation/bills",
   "history": [
     {
       "date": "2026-12-17",
@@ -16,6 +16,16 @@
     {
       "event": "Introduced in Rajya Sabha",
       "date": "2026-12-21",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Rajya Sabha",
+      "date": "2026-12-22",
+      "source": "https://sansad.in/rs/legislation/bills"
+    },
+    {
+      "event": "Passed by Lok Sabha",
+      "date": "2026-12-23",
       "source": "https://sansad.in/rs/legislation/bills"
     },
     {
@@ -29,9 +39,10 @@
   "ministry": "Housing and Urban Affairs",
   "documents": {
     "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/ee1221202630408PM.pdf?source=legislation",
-    "gazetteFile": "https://egazette.gov.in/WriteReadData/2026/279103.pdf"
+    "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/EE1228202663922PM.pdf?source=legislation",
+    "billPassedInBothHousesFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedBothHouses/nct11202731654PM.pdf?source=legislation"
   },
-  "registerStatus": "Pending",
+  "registerStatus": "Assented",
   "actNumber": "25",
   "actYear": 2026,
   "assentSource": "https://rashtrapatibhavan.gov.in/central-bills"
